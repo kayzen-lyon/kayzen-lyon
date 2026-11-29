@@ -32,15 +32,35 @@ Je code depuis 2007. Mon passé de commercial dans la high-tech me sert surtout 
 
 ## ⭐ À la une
 
-Cinq projets récents, tous gratuits. Trois sont publiés en open source sous licence MIT.
+Six projets récents, tous gratuits. Quatre sont publiés en open source sous licence MIT.
 
 | Projet | En une phrase | Accès |
 |---|---|---|
+| **[Sillage](https://github.com/kayzen-lyon/sillage)** | Savoir qui visite votre site et ce qu'il y lit, sans cookie ni adresse IP stockée | Libre (MIT) · [dépôt](https://github.com/kayzen-lyon/sillage) |
 | **[KAYZEN Flux](https://flux.kayzen-lyon.com)** | Télécharger et convertir vidéos et musiques, entièrement sur votre ordinateur | Libre (MIT) · [dépôt](https://github.com/kayzen-lyon/kayzenflux) |
 | **[eu-web-compliance](https://eu-web-compliance.kayzen-lyon.com)** | Un skill qui fait appliquer les obligations européennes par l'agent IA qui code le site | Libre (MIT) · [dépôt](https://github.com/kayzen-lyon/eu-web-compliance) |
 | **[Omnillink](https://omnillink.kayzen-lyon.com)** | Une API qui lit une page web à votre place et se branche aux agents IA via MCP | Libre (MIT), à héberger soi-même |
 | **[Studio AI](https://studio-ai.kayzen-lyon.com)** | 18 outils photo et vidéo par IA, sans inscription ni filigrane | Gratuit |
 | **[DocuSûr](https://docusur.kayzen-lyon.com)** | 75 outils pour PDF, images et documents, traités dans le navigateur | Gratuit |
+
+<details>
+<summary><b>🧭 Sillage</b> — la mesure d'audience sans cookie, offerte à tous les développeurs</summary>
+
+<br>
+
+**[Sillage](https://github.com/kayzen-lyon/sillage)** répond à une question simple : qui visite mon site, d'où vient-il et qu'a-t-il lu ? Une balise de moins de 1 Ko et un Worker Cloudflare suffisent, sur l'offre gratuite de Cloudflare Workers et D1.
+
+- **Le parcours de chaque visite** : les pages dans l'ordre, le temps passé sur chacune, la provenance et la campagne du lien ;
+- **Le type de réseau** : opérateur grand public, entreprise ou organisation, hébergeur, relais privé ; robots repérés et masqués ;
+- **Plusieurs sites** dans un même tableau de bord, en français, clair ou sombre ;
+- **Respectueux par conception** : aucun cookie, aucune adresse IP enregistrée, une empreinte qui change chaque jour, le signal Global Privacy Control respecté et un bouton d'opposition prêt à poser ;
+- **Zéro coût caché** : aucun service payant, aucune clé d'API à acheter, installation en une quinzaine de minutes.
+
+Pourquoi le donner ? Parce que les outils qui disent « qui visite votre site » coûtent souvent des dizaines d'euros par mois et reposent sur des cookies ou des empreintes difficiles à justifier en Europe. Sillage montre qu'on peut mesurer utilement sans suivre les gens. La feuille de route publique prévoit les événements automatiques, les robots d'IA, puis la reconnaissance des entreprises par leur SIREN à partir de données publiques.
+
+[Dépôt GitHub et installation](https://github.com/kayzen-lyon/sillage)
+
+</details>
 
 <details>
 <summary><b>🎬 KAYZEN Flux</b> — ce qu'il fait, et pourquoi je le donne</summary>
@@ -134,6 +154,7 @@ Retours, rapports de bogue, traductions et contributions sont les bienvenus sur 
 
 | Outil | Ce qu'il fait | Accès |
 |---|---|---|
+| **[Sillage](https://github.com/kayzen-lyon/sillage)** | Mesure d'audience sans cookie : parcours, provenance et type de réseau des visiteurs, sans adresse IP stockée | Libre (MIT) |
 | **[Konsent](https://konsent.kayzen-lyon.com)** | Audit RGPD : ce que votre site dépose avant le consentement, et le comportement réel du code face au choix du visiteur | Audit gratuit |
 | **[Konforme](https://konforme.kayzen-lyon.com)** | Contrôles d'accessibilité RGAA et WCAG, avec pistes de correction | En ligne |
 | **[eu-web-compliance](https://github.com/kayzen-lyon/eu-web-compliance)** | Accessibilité, RGPD, AI Act, sécurité ANSSI et droit de la consommation, appliqués par l'agent IA qui code le site | Libre (MIT) |
@@ -183,6 +204,7 @@ Retours, rapports de bogue, traductions et contributions sont les bienvenus sur 
 
 | Dépôt | Description | Technologies |
 |---|---|---|
+| [**sillage**](https://github.com/kayzen-lyon/sillage) | Mesure d'audience sans cookie ni IP stockée, multi-site, sur l'offre gratuite de Cloudflare | TypeScript, Cloudflare Workers, D1, React |
 | [**kayzenflux**](https://github.com/kayzen-lyon/kayzenflux) | Téléchargeur et convertisseur multimédia local, sans publicité ni pistage | Electron, React, TypeScript, yt-dlp, FFmpeg |
 | [**eu-web-compliance**](https://github.com/kayzen-lyon/eu-web-compliance) | Skill pour agents IA : sites conformes aux obligations européennes (EAA, RGAA, RGPD, AI Act, ANSSI, consommation) | Node.js, Python |
 | [**kayzen-turf-ai**](https://github.com/kayzen-lyon/kayzen-turf-ai) | PronoTurf : pronostics hippiques par modèle multi-agents, marché par opérateur, chronos, poids et forme | Next.js, Postgres |
