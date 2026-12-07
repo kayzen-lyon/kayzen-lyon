@@ -7,6 +7,7 @@
   <a href="https://www.kayzen-lyon.com/portfolio"><img src="https://img.shields.io/badge/Portfolio-41%20réalisations-1F3B61?style=for-the-badge" alt="Portfolio : 41 réalisations"></a>
   <a href="https://www.linkedin.com/in/tarek-belhadj-lyon/"><img src="https://img.shields.io/badge/LinkedIn-tarek--belhadj--lyon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Tarek Belhadj"></a>
   <a href="mailto:contact@kayzen-lyon.fr"><img src="https://img.shields.io/badge/Email-contact@kayzen--lyon.fr-0BBE6D?style=for-the-badge&logo=gmail&logoColor=white" alt="Écrire à contact@kayzen-lyon.fr"></a>
+  <a href="https://lounge.ai/@kayzen-lyon"><img src="https://lounge.ai/api/badge/kayzen-lyon" alt="Tarek Belhadj sur AI Lounge" height="28"></a>
 </p>
 
 ## 👋 Bonjour, je suis Tarek
