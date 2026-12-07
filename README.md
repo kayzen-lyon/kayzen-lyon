@@ -12,7 +12,7 @@
 
 ## 👋 Bonjour, je suis Tarek
 
-Développeur web full stack et spécialiste SEO, j'ai fondé **KAYZEN LYON**, agence web et studio produit à Lyon. Je conçois des sites rapides et bien référencés pour les PME, et je publie des outils gratuits autour de trois sujets :
+Développeur web full stack et spécialiste SEO, j'ai fondé **KAYZEN LYON**, agence web et studio produit à Lyon. Je conçois des sites rapides et bien référencés pour les PME, et je publie des outils gratuits autour de quatre sujets :
 
 - **la visibilité** : SEO, GEO, moteurs de réponse IA ;
 - **la conformité** : RGPD, accessibilité RGAA, AI Act ;
