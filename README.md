@@ -204,7 +204,7 @@ Retours, rapports de bogue, traductions et contributions sont les bienvenus sur 
 | Outil | Ce qu'il fait | Accès |
 |---|---|---|
 | **[Omnillink](https://omnillink.kayzen-lyon.com)** | API qui lit une page web (métadonnées, contenu, captures, PDF) et se branche aux agents IA via MCP | Libre (MIT), démo sans inscription |
-| **[JURIS LIMEN](https://juris-limen.vercel.app)** | Recherche de jurisprudence et de codes à la date des faits, références vérifiées sur Légifrance et Judilibre, serveur MCP | Gratuit pendant la bêta |
+| **[JURIS LIMEN](https://juris-limen.skyymar69.workers.dev)** | Recherche de jurisprudence et de codes à la date des faits, références vérifiées sur Légifrance et Judilibre, serveur MCP | Gratuit pendant la bêta |
 | **[Lex Foncier](https://foncier.kayzen-lyon.com)** | Dossier foncier d'une adresse, construit à partir des données publiques sur les terrains et les bâtiments | 3 analyses gratuites par jour |
 | **[KAYZEN AI Radar](https://radar-ai.kayzen-lyon.com)** | Média francophone sur l'IA (modèles, agents, MCP, open source), avec sources officielles citées | En ligne |
 
@@ -213,7 +213,7 @@ Retours, rapports de bogue, traductions et contributions sont les bienvenus sur 
 | Outil | Ce qu'il fait | Accès |
 |---|---|---|
 | **[Studio AI](https://studio-ai.kayzen-lyon.com)** | 18 outils photo et vidéo par IA, qui tournent pour la plupart dans le navigateur | Gratuit, sans inscription ni filigrane |
-| **[Studio](https://studio-ai-mauve.vercel.app)** | Retouche photo RAW non destructive | En ligne |
+| **[Studio](https://studio-ai.kayzen-lyon.com)** | Retouche photo RAW non destructive | En ligne |
 | **[KAYZEN Flux](https://flux.kayzen-lyon.com)** | Téléchargement et conversion de vidéos et musiques en MP3, M4A, Opus, FLAC ou MP4, sur votre ordinateur | Libre (MIT) |
 | **[Kreate](https://kreate.kayzen-lyon.com)** | Générateur de fichier DESIGN.md (design system d'un site) pour les agents IA, contrastes WCAG vérifiés | Libre (MIT) |
 | **[DocuSûr](https://docusur.kayzen-lyon.com)** | 75 outils pour PDF, images et documents, traités dans le navigateur | Gratuit, sans inscription |
@@ -226,11 +226,11 @@ Retours, rapports de bogue, traductions et contributions sont les bienvenus sur 
 | **[LinkUp](https://linkup.kayzen-lyon.com)** | Contenus pour 16 réseaux sociaux et messageries : rédaction par IA, validation client sans compte, contrôle de conformité, données en Europe | Bêta privée · démonstration libre |
 | **[Eligia](https://eligia.kayzen-lyon.com)** | Aides publiques auxquelles vous pouvez prétendre, conditions sourcées (pilote dans le Rhône) | Bêta · gratuit, sans compte |
 | **[Météo by KAYZEN](https://meteo.kayzen-lyon.com)** | Prévisions locales heure par heure, radar, satellite et données météo spécialisées | Gratuit, sans publicité |
-| **[Restomix](https://tableo-sepia.vercel.app)** | Commandes et paiements à table par QR code pour les restaurants (React, Supabase) | Essai gratuit |
+| **[Restomix](https://restomix.kayzen-lyon.com)** | Commandes et paiements à table par QR code pour les restaurants (React, Supabase) | Essai gratuit |
 | **[Nutriéa](https://nutriea.kayzen-lyon.com)** | Guides sur le jeûne, les plantes, les vitamines et les minéraux, sourcés sur PubMed — 797 pages | Gratuit, sans publicité |
 | **[Astrolabe](https://astrolabe.kayzen-lyon.com)** | Numérologie, thème natal et arts divinatoires, avec journal personnel | Gratuit, sans inscription |
-| **[PronoTurf](https://kayzen-turf-ai.vercel.app)** | Pronostics hippiques : modèle multi-agents Plackett-Luce, logique de pari fondée sur la CLV | En ligne |
-| **[PronoFoot](https://pronofoot-pearl.vercel.app)** | Analyse prédictive et gestion de bankroll | En ligne |
+| **[PronoTurf](https://kayzen-turf-ai.skyymar69.workers.dev)** | Pronostics hippiques : modèle multi-agents Plackett-Luce, logique de pari fondée sur la CLV | En ligne |
+| **[PronoFoot](https://pronofoot.skyymar69.workers.dev)** | Analyse prédictive et gestion de bankroll | En ligne |
 
 ---
 
@@ -257,14 +257,14 @@ Une sélection. Le portfolio complet (58 réalisations) est sur **[kayzen-lyon.c
 
 | Bâtiment & artisanat | Restauration & commerce | Culture, santé & services |
 |---|---|---|
-| [Muller Toiture](https://mullertoiture.vercel.app) — estimateur de toiture | [Au P'tit Zinc](https://www.auptitzinc.fr) | [Acte 2 Théâtre](https://acte2theatre.vercel.app) — billetterie |
-| [BTP EA Rénovation](https://www.btp-ea-renovation.com) | [Chez Mounier](https://chez-mounier-liard.vercel.app) — bouchon lyonnais | [Art Scénic](https://velvet-stage-arts-main.vercel.app) |
-| [SER & BAT](https://www.seretbat.fr) | [Grand Café du Commerce](https://grandcafeducommerce.vercel.app) | [Congrès JOD 2026](https://www.congres-jod.org) — inscriptions |
-| [AH Élec Rénov](https://ah-elec-renov.vercel.app) — tunnel de devis | [La Raffinerie](https://la-raffinerie-lyon.vercel.app) | [Hans Leutenegger SA](https://hl-web-master.vercel.app) — portail emploi multilingue |
-| [Damien Mugnier](https://damien-mugnier-main.vercel.app) — carrelage | [Maison Victoire](https://maison-victoire.vercel.app) — bilingue | [France Évasions](https://www.france-evasions.fr) — location d'autocars |
+| [Muller Toiture](https://mullertoiture.skyymar69.workers.dev) — estimateur de toiture | [Au P'tit Zinc](https://www.auptitzinc.fr) | [Acte 2 Théâtre](https://acte2theatre.skyymar69.workers.dev) — billetterie |
+| [BTP EA Rénovation](https://www.btp-ea-renovation.com) | [Chez Mounier](https://chez-mounier-liard.vercel.app) — bouchon lyonnais | [Art Scénic](https://velvet-stage-arts-main.skyymar69.workers.dev) |
+| [SER & BAT](https://www.seretbat.fr) | [Grand Café du Commerce](https://neo-bistro-vision-main.skyymar69.workers.dev) | [Congrès JOD 2026](https://www.congres-jod.org) — inscriptions |
+| [AH Élec Rénov](https://ah-elec-renov.skyymar69.workers.dev) — tunnel de devis | [La Raffinerie](https://la-raffinerie-lyon.skyymar69.workers.dev) | [Hans Leutenegger SA](https://hl-web.skyymar69.workers.dev) — portail emploi multilingue |
+| [Damien Mugnier](https://damien-mugnier-main.vercel.app) — carrelage | [Maison Victoire](https://maison-victoire.skyymar69.workers.dev) — bilingue | [France Évasions](https://www.france-evasions.fr) — location d'autocars |
 | [Net Rénovation](https://www.net-renovation.fr) | [Boucherie de l'Avenue](https://www.boucherie-avenue.fr) | [Philippe Reynaud](https://www.philippe-reynaud.fr) — photographe |
-| [LM Espace Vert](https://www.lm-espace-vert.fr) | [Restaurant Zigana](https://zigana.vercel.app) | [Atelier JUMP](https://atelier-jump-pr.vercel.app) — textile |
-| [Le Galant](https://legalant.vercel.app) — coutellerie | [Halles de Lyon Paul Bocuse](https://halles-paul-bocuse-master.vercel.app) | |
+| [LM Espace Vert](https://www.lm-espace-vert.fr) | [Restaurant Zigana](https://zigana.vercel.app) | [Atelier JUMP](https://atelier-jump-pr.skyymar69.workers.dev) — textile |
+| [Le Galant](https://legalant.vercel.app) — coutellerie | [Halles de Lyon Paul Bocuse](https://halles-paul-bocuse-master.skyymar69.workers.dev) | |
 
 ---
 
