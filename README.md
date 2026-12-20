@@ -44,7 +44,7 @@ Les dernières créations, toutes gratuites ou en démonstration libre.
 | **[Kreate](https://kreate.kayzen-lyon.com)** 🆕 | Le design system d'un site public résumé dans un fichier DESIGN.md, contrastes WCAG vérifiés | Libre (MIT) · [dépôt](https://github.com/kayzen-lyon/kayzen-kreate) |
 | **[Kortex](https://kortex.kayzen-lyon.com)** 🆕 | Évaluer un site face aux exigences de l'AI Act, avec une preuve pour chaque constat | Bêta · test gratuit, sans compte |
 | **[Eligia](https://eligia.kayzen-lyon.com)** 🆕 | Trouver les aides publiques auxquelles on a droit, conditions sourcées (pilote dans le Rhône) | Bêta · gratuit, sans compte |
-| **[Sillage](https://github.com/kayzen-lyon/sillage)** | Savoir qui visite votre site et ce qu'il y lit, sans cookie ni adresse IP stockée | Libre (MIT) · [dépôt](https://github.com/kayzen-lyon/sillage) |
+| **[Sillage](https://github.com/kayzen-lyon/sillage)** | Savoir qui visite votre site et ce qu'il y lit, sans cookie ni adresse IP stockée | Code ouvert (BSL 1.1) · [dépôt](https://github.com/kayzen-lyon/sillage) |
 | **[KAYZEN Flux](https://flux.kayzen-lyon.com)** | Télécharger et convertir vidéos et musiques, entièrement sur votre ordinateur | Libre (MIT) · [dépôt](https://github.com/kayzen-lyon/kayzenflux) |
 | **[eu-web-compliance](https://eu-web-compliance.kayzen-lyon.com)** | Un skill qui fait appliquer les obligations européennes par l'agent IA qui code le site | Libre (MIT) · [dépôt](https://github.com/kayzen-lyon/eu-web-compliance) |
 
@@ -73,7 +73,7 @@ Gratuit pour les particuliers et les entreprises, sans essai ni abonnement. Wind
 
 <br>
 
-**[Sillage](https://github.com/kayzen-lyon/sillage)** répond à une question simple : qui visite mon site, d'où vient-il et qu'a-t-il lu ? Une balise de moins de 1 Ko et un Worker Cloudflare suffisent, sur l'offre gratuite de Cloudflare Workers et D1.
+**[Sillage](https://github.com/kayzen-lyon/sillage)** répond à une question simple : qui visite mon site, d'où vient-il et qu'a-t-il lu ? Une balise de moins de 2 Ko et un Worker Cloudflare suffisent, sur l'offre gratuite de Cloudflare Workers et D1.
 
 - **Le parcours de chaque visite** : les pages dans l'ordre, le temps passé sur chacune, la provenance et la campagne du lien ;
 - **Le type de réseau** : opérateur grand public, entreprise ou organisation, hébergeur, relais privé ; robots repérés et masqués ;
@@ -183,7 +183,7 @@ Retours, rapports de bogue, traductions et contributions sont les bienvenus sur 
 
 | Outil | Ce qu'il fait | Accès |
 |---|---|---|
-| **[Sillage](https://github.com/kayzen-lyon/sillage)** | Mesure d'audience sans cookie : parcours, provenance et type de réseau des visiteurs, sans adresse IP stockée | Libre (MIT) |
+| **[Sillage](https://github.com/kayzen-lyon/sillage)** | Mesure d'audience sans cookie : parcours, provenance et type de réseau des visiteurs, sans adresse IP stockée | Code ouvert (BSL 1.1) |
 | **[Konsent](https://konsent.kayzen-lyon.com)** | Audit RGPD : ce que votre site dépose avant le consentement, et le comportement réel du code face au choix du visiteur | Audit gratuit |
 | **[Konforme](https://konforme.kayzen-lyon.com)** | Contrôles d'accessibilité RGAA et WCAG, avec pistes de correction | En ligne |
 | **[eu-web-compliance](https://github.com/kayzen-lyon/eu-web-compliance)** | Accessibilité, RGPD, AI Act, sécurité ANSSI et droit de la consommation, appliqués par l'agent IA qui code le site | Libre (MIT) |
@@ -241,6 +241,10 @@ Retours, rapports de bogue, traductions et contributions sont les bienvenus sur 
 | [**sillage**](https://github.com/kayzen-lyon/sillage) | Mesure d'audience sans cookie ni IP stockée, multi-site, sur l'offre gratuite de Cloudflare | TypeScript, Cloudflare Workers, D1, React |
 | [**kayzenflux**](https://github.com/kayzen-lyon/kayzenflux) | Téléchargeur et convertisseur multimédia local, sans publicité ni pistage | Electron, React, TypeScript, yt-dlp, FFmpeg |
 | [**eu-web-compliance**](https://github.com/kayzen-lyon/eu-web-compliance) | Skill pour agents IA : sites conformes aux obligations européennes (EAA, RGAA, RGPD, AI Act, ANSSI, consommation) | Node.js, Python |
+| [**docusur**](https://github.com/kayzen-lyon/docusur) | DocuSûr : 86 outils PDF, images et Office qui tournent dans le navigateur, sans téléversement | TypeScript, React, Vite |
+| [**kayzen-kloud**](https://github.com/kayzen-lyon/kayzen-kloud) | Kayzen Kloud : le stockage Telegram monté comme un lecteur Windows | C#, .NET, Dokan |
+| [**linkforge**](https://github.com/kayzen-lyon/linkforge) | Omnillink : API d'intelligence de liens (métadonnées, captures, PDF) avec point d'entrée MCP | TypeScript, Node.js |
+| [**kosmos**](https://github.com/kayzen-lyon/kosmos) | Kosmos : atlas d'astronomie en français, scènes 3D et données ouvertes sourcées | Next.js, Three.js, TypeScript |
 | [**kayzen-kreate**](https://github.com/kayzen-lyon/kayzen-kreate) | Générateur DESIGN.md gratuit : le design system d'un site en un fichier, pour Claude, Cursor et Copilot | TypeScript |
 | [**Konsent**](https://github.com/kayzen-lyon/Konsent) | Audit automatisé RGPD, cookies et traceurs, indépendant de toute plateforme de consentement | TypeScript |
 | [**sentinel-kayzen**](https://github.com/kayzen-lyon/sentinel-kayzen) | Sentinel : pentest autonome par agents IA | TypeScript |
